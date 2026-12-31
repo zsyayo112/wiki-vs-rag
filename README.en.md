@@ -1,5 +1,7 @@
 # wiki-vs-rag: LLM Wiki and RAG compared under equal query limits
 
+[![Report (Chinese)](https://img.shields.io/badge/Report-ModelScope-624aff?logo=modelscope)](https://modelscope.cn/posts/442655) [![Dataset](https://img.shields.io/badge/Dataset-ModelScope-624aff?logo=modelscope)](https://modelscope.cn/datasets/syzHal/wiki-vs-rag-runs) [![Notebook](https://img.shields.io/badge/Notebook-Jupyter-F37626?logo=jupyter&logoColor=white)](notebooks/wiki-vs-rag.ipynb)
+
 **This repository compares an LLM Wiki with RAG over the original passages on 500 two-hop questions, giving both agents the same query limits, in order to separate the gain from compiling the documents from the gain from querying repeatedly.** It contains the code, per-question records and a script that recomputes every table offline and free of charge.
 
 [中文（完整版）](README.md) · [Fact sheet (Chinese)](docs/facts.zh-CN.md) · [Source of each number (Chinese)](docs/claims.md)

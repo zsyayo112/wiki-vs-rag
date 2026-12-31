@@ -1,5 +1,7 @@
 # wiki-vs-rag：相同查询上限下 LLM Wiki 与 RAG 的对照实验
 
+[![技术报告](https://img.shields.io/badge/Report-ModelScope-624aff?logo=modelscope)](https://modelscope.cn/posts/442655) [![数据集](https://img.shields.io/badge/Dataset-ModelScope-624aff?logo=modelscope)](https://modelscope.cn/datasets/syzHal/wiki-vs-rag-runs) [![Notebook](https://img.shields.io/badge/Notebook-Jupyter-F37626?logo=jupyter&logoColor=white)](notebooks/wiki-vs-rag.ipynb)
+
 **本仓库在 500 道两跳题上比较直接检索原文的 RAG 与 LLM Wiki，二者使用相同的查询上限，用以区分 Wiki 的性能增益来自资料编译，还是来自多次查询。** 仓库包含代码、逐题记录和重算脚本；重算全部表格无需联网，也不产生费用。
 
 [English](README.en.md) · [摘要](#摘要) · [主要结果](#主要结果) · [实验设置](#实验设置) · [结果分析](#结果分析) · [相关工作](#相关工作) · [局限](#局限与有效性威胁) · [复现](#复现) · [事实清单](docs/facts.zh-CN.md) · [数字出处](docs/claims.md)
@@ -152,6 +154,7 @@ python3 results/recompute.py --records lab/runs/mine --data lab/data/musique --s
 
 - [`src/wiki_vs_rag/`](src/wiki_vs_rag/)：四种方法、检索、Wiki 编译和计费
 - [`results/`](results/)：逐题记录、汇总结果和重算脚本
+- [`notebooks/`](notebooks/wiki-vs-rag.ipynb)：由公开数据集重新计算三项结果的 Notebook，附运行输出
 - [`docs/`](docs/)：插图、事实清单，以及 README 中每个数字的出处
 - [`tests/`](tests/)：单元测试，其中一项检查 README 中的数字是否均有出处
 
