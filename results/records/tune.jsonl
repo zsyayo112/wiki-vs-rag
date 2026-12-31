@@ -1,0 +1,250 @@
+{"arm":"closed","id":"2hop__194532_57594","prediction":"Colt Single Action Army","error":null,"em":0.0,"f1":0.0,"yuan":0.0001133,"forced":false}
+{"arm":"closed","id":"2hop__557496_57594","prediction":"If you meant **Evan Rachel Wood** (who plays Dolores), her real-life spouse at one point was musician **Jamie Bell** (no, that's incorrect; Jamie Bell is an actor). Evan Rachel Wood was married to **Jamie Bell**? No, she dated him. She was married to **Mary Lynn Rajskub**? No. She was married to **James Marsden**? No. She was married to **Jamie Bell**? No. Actually, Evan Rachel Wood was married to **Jamie Bell** is false","error":null,"em":0.0,"f1":0.0,"yuan":0.0009044,"forced":false}
+{"arm":"closed","id":"2hop__273020_57594","prediction":"Colt Single Action Army","error":null,"em":0.0,"f1":0.0,"yuan":0.0007046,"forced":false}
+{"arm":"closed","id":"2hop__362912_97805","prediction":"Amphibious training","error":null,"em":0.0,"f1":0.0,"yuan":0.000906,"forced":false}
+{"arm":"closed","id":"2hop__286268_97805","prediction":"Let","error":null,"em":0.0,"f1":0.0,"yuan":0.0009052,"forced":false}
+{"arm":"closed","id":"2hop__367336_97805","prediction":"World War II","error":null,"em":0.0,"f1":0.4,"yuan":0.000319,"forced":false}
+{"arm":"closed","id":"2hop__83257_19033","prediction":"WrestleMania XXIV","error":null,"em":0.0,"f1":0.0,"yuan":0.0001216,"forced":false}
+{"arm":"closed","id":"2hop__421324_97805","prediction":"Actually, looking at similar trivia questions, they often refer to the **Winter War** or **Continuation War**. Let's look for a more specific constraint","error":null,"em":0.0,"f1":0.17391304347826086,"yuan":0.0009084,"forced":false}
+{"arm":"closed","id":"2hop__472486_97805","prediction":"However, looking at similar trivia questions,","error":null,"em":0.0,"f1":0.0,"yuan":0.0009076,"forced":false}
+{"arm":"closed","id":"2hop__91021_19033","prediction":"Wait","error":null,"em":0.0,"f1":0.0,"yuan":0.0009116,"forced":false}
+{"arm":"closed","id":"2hop__80637_19033","prediction":"WrestleMania XXIV","error":null,"em":0.0,"f1":0.0,"yuan":0.0001232,"forced":false}
+{"arm":"closed","id":"2hop__424294_19033","prediction":"WWE","error":null,"em":0.0,"f1":0.0,"yuan":0.000114,"forced":false}
+{"arm":"closed","id":"2hop__55463_19033","prediction":"Given the phrasing \"Where did... win\", it likely refers to the location of the event where he captured a major title in 2008. The most notable championship win for him in 2008 was the World Heavyweight Championship at Night of Champions in Cleveland, Ohio, or the Intercontinental Championship at Backlash in Baltimore, Maryland. Since the question specifies \"the wrestler who has won the most intercontinental championships\" (Jericho), and asks where he *won* in 2008, it could refer to either. However, often these trivia questions point to","error":null,"em":0.0,"f1":0.0,"yuan":0.00091,"forced":false}
+{"arm":"closed","id":"2hop__363214_590899","prediction":"Los Angeles County","error":null,"em":0.0,"f1":0.3333333333333333,"yuan":0.0001114,"forced":false}
+{"arm":"closed","id":"2hop__157251_556157","prediction":"Limpopo River","error":null,"em":1.0,"f1":1.0,"yuan":0.0001138,"forced":false}
+{"arm":"closed","id":"2hop__157339_156796","prediction":"Or perhaps there is a","error":null,"em":0.0,"f1":0.0,"yuan":0.0009052,"forced":false}
+{"arm":"closed","id":"2hop__157285_556157","prediction":"Limpopo River","error":null,"em":1.0,"f1":1.0,"yuan":0.0002415,"forced":false}
+{"arm":"closed","id":"2hop__70338_160040","prediction":"Job","error":null,"em":0.0,"f1":0.0,"yuan":0.0002512,"forced":false}
+{"arm":"closed","id":"2hop__70338_36240","prediction":"Job 19:20","error":null,"em":0.0,"f1":0.0,"yuan":0.000708,"forced":false}
+{"arm":"closed","id":"2hop__859431_18803","prediction":"selling itself","error":null,"em":0.0,"f1":0.0,"yuan":0.0001183,"forced":false}
+{"arm":"closed","id":"2hop__359312_18803","prediction":"selling it","error":null,"em":0.0,"f1":0.0,"yuan":0.0001151,"forced":false}
+{"arm":"closed","id":"2hop__796221_18803","prediction":"scrapping","error":null,"em":0.0,"f1":0.0,"yuan":0.0001151,"forced":false}
+{"arm":"closed","id":"2hop__242938_18803","prediction":"In April 2","error":null,"em":0.0,"f1":0.13333333333333333,"yuan":0.000914,"forced":false}
+{"arm":"closed","id":"2hop__695432_18803","prediction":"decommissioning","error":null,"em":0.0,"f1":0.0,"yuan":0.0001178,"forced":false}
+{"arm":"closed","id":"2hop__442516_595885","prediction":"Kenya","error":null,"em":0.0,"f1":0.0,"yuan":0.0004089,"forced":false}
+{"arm":"closed","id":"2hop__307719_121900","prediction":"University of Virginia","error":null,"em":0.0,"f1":0.4,"yuan":0.0001945,"forced":false}
+{"arm":"closed","id":"2hop__68158_189357","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.0003215,"forced":false}
+{"arm":"closed","id":"2hop__77878_189357","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.0001071,"forced":false}
+{"arm":"closed","id":"2hop__142699_67465","prediction":"2013","error":null,"em":0.0,"f1":0.0,"yuan":0.0001176,"forced":false}
+{"arm":"closed","id":"2hop__215898_67465","prediction":"2006","error":null,"em":0.0,"f1":0.0,"yuan":0.0001184,"forced":false}
+{"arm":"closed","id":"2hop__567588_67465","prediction":"March 8, 2016","error":null,"em":0.0,"f1":0.3333333333333333,"yuan":0.0002518,"forced":false}
+{"arm":"closed","id":"2hop__518354_67465","prediction":"November 10, 2010","error":null,"em":0.0,"f1":0.0,"yuan":0.0002294,"forced":false}
+{"arm":"closed","id":"2hop__536283_67465","prediction":"2006","error":null,"em":0.0,"f1":0.0,"yuan":0.0001152,"forced":false}
+{"arm":"closed","id":"2hop__6744_6731","prediction":"Eastern and Western","error":null,"em":0.0,"f1":0.2857142857142857,"yuan":0.0001114,"forced":false}
+{"arm":"closed","id":"2hop__6745_6731","prediction":"Balearic and Central Catalan","error":null,"em":0.0,"f1":0.5,"yuan":0.0001227,"forced":false}
+{"arm":"closed","id":"2hop__83489_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0002512,"forced":false}
+{"arm":"closed","id":"2hop__83800_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0002142,"forced":false}
+{"arm":"closed","id":"2hop__16632_110014","prediction":"Pliny the","error":null,"em":0.0,"f1":0.0,"yuan":0.0009092,"forced":false}
+{"arm":"closed","id":"2hop__44259_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0002247,"forced":false}
+{"arm":"closed","id":"2hop__35989_623159","prediction":"Vologda Oblast","error":null,"em":0.0,"f1":0.5,"yuan":0.0001152,"forced":false}
+{"arm":"closed","id":"2hop__144784_623159","prediction":"Let's","error":null,"em":0.0,"f1":0.0,"yuan":0.0009052,"forced":false}
+{"arm":"closed","id":"2hop__147260_623159","prediction":"Lower Saxony","error":null,"em":0.0,"f1":0.0,"yuan":0.0002688,"forced":false}
+{"arm":"closed","id":"2hop__156702_51769","prediction":"10-13 years","error":null,"em":0.0,"f1":0.2857142857142857,"yuan":0.0002822,"forced":false}
+{"arm":"closed","id":"2hop__590631_110882","prediction":"Actually, there is a very prominent song","error":null,"em":0.0,"f1":0.0,"yuan":0.0009052,"forced":false}
+{"arm":"closed","id":"2hop__677160_110882","prediction":"1983","error":null,"em":0.0,"f1":0.0,"yuan":0.0001128,"forced":false}
+{"arm":"closed","id":"2hop__109242_113442","prediction":"January 24, 1865","error":null,"em":0.0,"f1":0.0,"yuan":0.0001287,"forced":false}
+{"arm":"closed","id":"2hop__388467_110882","prediction":"1970","error":null,"em":0.0,"f1":0.0,"yuan":0.0001152,"forced":false}
+{"arm":"closed","id":"2hop__253612_110882","prediction":"1968","error":null,"em":0.0,"f1":0.0,"yuan":0.000116,"forced":false}
+{"arm":"closed","id":"2hop__814856_110882","prediction":"Let's reconsider the phrasing \"the Smile performer\". This could be a reference to the movie *Smile* (20","error":null,"em":0.0,"f1":0.0,"yuan":0.0009004,"forced":false}
+{"arm":"closed","id":"2hop__540035_113442","prediction":"February 22, 1875","error":null,"em":0.0,"f1":0.0,"yuan":0.0002602,"forced":false}
+{"arm":"rag","id":"2hop__194532_57594","prediction":"Thompson submachine gun","error":null,"em":0.0,"f1":0.0,"yuan":0.0038341,"forced":false}
+{"arm":"rag","id":"2hop__557496_57594","prediction":"Thompson submachine gun","error":null,"em":0.0,"f1":0.0,"yuan":0.0039239,"forced":false}
+{"arm":"rag","id":"2hop__273020_57594","prediction":"Thompson submachine gun","error":null,"em":0.0,"f1":0.0,"yuan":0.0040364,"forced":false}
+{"arm":"rag","id":"2hop__362912_97805","prediction":"World War II","error":null,"em":0.0,"f1":0.4,"yuan":0.0026978,"forced":false}
+{"arm":"rag","id":"2hop__286268_97805","prediction":"World War II","error":null,"em":0.0,"f1":0.4,"yuan":0.0029201,"forced":false}
+{"arm":"rag","id":"2hop__367336_97805","prediction":"Winter War","error":null,"em":1.0,"f1":1.0,"yuan":0.0031102,"forced":false}
+{"arm":"rag","id":"2hop__83257_19033","prediction":"Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0036323,"forced":false}
+{"arm":"rag","id":"2hop__421324_97805","prediction":"Continuation War","error":null,"em":0.0,"f1":0.5,"yuan":0.0033297,"forced":false}
+{"arm":"rag","id":"2hop__472486_97805","prediction":"Falklands War","error":null,"em":0.0,"f1":0.5,"yuan":0.0031395,"forced":false}
+{"arm":"rag","id":"2hop__91021_19033","prediction":"Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0037237,"forced":false}
+{"arm":"rag","id":"2hop__80637_19033","prediction":"Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0034872,"forced":false}
+{"arm":"rag","id":"2hop__424294_19033","prediction":"2010 Winter Olympics","error":null,"em":0.0,"f1":0.0,"yuan":0.0033487,"forced":false}
+{"arm":"rag","id":"2hop__55463_19033","prediction":"Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0037561,"forced":false}
+{"arm":"rag","id":"2hop__363214_590899","prediction":"Santa Clara County","error":null,"em":1.0,"f1":1.0,"yuan":0.0027826,"forced":false}
+{"arm":"rag","id":"2hop__157251_556157","prediction":"Limpopo River","error":null,"em":1.0,"f1":1.0,"yuan":0.0023565,"forced":false}
+{"arm":"rag","id":"2hop__157339_156796","prediction":"Limpopo River","error":null,"em":1.0,"f1":1.0,"yuan":0.0024381,"forced":false}
+{"arm":"rag","id":"2hop__157285_556157","prediction":"Mzingwane River","error":null,"em":0.0,"f1":0.5,"yuan":0.0022597,"forced":false}
+{"arm":"rag","id":"2hop__70338_160040","prediction":"Job","error":null,"em":0.0,"f1":0.0,"yuan":0.0031377,"forced":false}
+{"arm":"rag","id":"2hop__70338_36240","prediction":"Genesis","error":null,"em":0.0,"f1":0.6666666666666666,"yuan":0.0037303,"forced":false}
+{"arm":"rag","id":"2hop__859431_18803","prediction":"divest from downstream business of all African countries except South Africa and Egypt","error":null,"em":0.0,"f1":0.16,"yuan":0.0033719,"forced":false}
+{"arm":"rag","id":"2hop__359312_18803","prediction":"trying to find a potential buyer for all of its operations in Finland","error":null,"em":1.0,"f1":1.0,"yuan":0.00325,"forced":false}
+{"arm":"rag","id":"2hop__796221_18803","prediction":"divest from downstream business of all African countries except South Africa and Egypt","error":null,"em":0.0,"f1":0.16,"yuan":0.0034095,"forced":false}
+{"arm":"rag","id":"2hop__242938_18803","prediction":"divest from downstream business of all African countries except South Africa and Egypt","error":null,"em":0.0,"f1":0.16,"yuan":0.0037922,"forced":false}
+{"arm":"rag","id":"2hop__695432_18803","prediction":"divest from downstream business of all African countries except South Africa and Egypt","error":null,"em":0.0,"f1":0.16,"yuan":0.0035915,"forced":false}
+{"arm":"rag","id":"2hop__442516_595885","prediction":"Tanzania","error":null,"em":1.0,"f1":1.0,"yuan":0.0023679,"forced":false}
+{"arm":"rag","id":"2hop__307719_121900","prediction":"Duke University","error":null,"em":0.0,"f1":0.5,"yuan":0.0039359,"forced":false}
+{"arm":"rag","id":"2hop__68158_189357","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.0027391,"forced":false}
+{"arm":"rag","id":"2hop__77878_189357","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.0028562,"forced":false}
+{"arm":"rag","id":"2hop__142699_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0033336,"forced":false}
+{"arm":"rag","id":"2hop__215898_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0030768,"forced":false}
+{"arm":"rag","id":"2hop__567588_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0032308,"forced":false}
+{"arm":"rag","id":"2hop__518354_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0029614,"forced":false}
+{"arm":"rag","id":"2hop__536283_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0034898,"forced":false}
+{"arm":"rag","id":"2hop__6744_6731","prediction":"Northwestern Catalan and Valencian","error":null,"em":1.0,"f1":1.0,"yuan":0.0031363,"forced":false}
+{"arm":"rag","id":"2hop__6745_6731","prediction":"Northwestern Catalan and Valencian","error":null,"em":1.0,"f1":1.0,"yuan":0.0028226,"forced":false}
+{"arm":"rag","id":"2hop__83489_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0036665,"forced":false}
+{"arm":"rag","id":"2hop__83800_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0047678,"forced":false}
+{"arm":"rag","id":"2hop__16632_110014","prediction":"1517","error":null,"em":1.0,"f1":1.0,"yuan":0.0045121,"forced":false}
+{"arm":"rag","id":"2hop__44259_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0049752,"forced":false}
+{"arm":"rag","id":"2hop__35989_623159","prediction":"Yaroslavl Oblast","error":null,"em":1.0,"f1":1.0,"yuan":0.0029555,"forced":false}
+{"arm":"rag","id":"2hop__144784_623159","prediction":"Yaroslavl Oblast","error":null,"em":1.0,"f1":1.0,"yuan":0.0030603,"forced":false}
+{"arm":"rag","id":"2hop__147260_623159","prediction":"Rostov","error":null,"em":0.0,"f1":0.0,"yuan":0.0029899,"forced":false}
+{"arm":"rag","id":"2hop__156702_51769","prediction":"10.75 years","error":null,"em":0.0,"f1":0.2857142857142857,"yuan":0.0035425,"forced":false}
+{"arm":"rag","id":"2hop__590631_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0036138,"forced":false}
+{"arm":"rag","id":"2hop__677160_110882","prediction":"6 August 2010","error":null,"em":0.0,"f1":0.0,"yuan":0.0029476,"forced":false}
+{"arm":"rag","id":"2hop__109242_113442","prediction":"August 13, 1896","error":null,"em":0.0,"f1":1.0,"yuan":0.0028523,"forced":false}
+{"arm":"rag","id":"2hop__388467_110882","prediction":"unknown","error":null,"em":0.0,"f1":0.0,"yuan":0.0035051,"forced":false}
+{"arm":"rag","id":"2hop__253612_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0033579,"forced":false}
+{"arm":"rag","id":"2hop__814856_110882","prediction":"There is no passage providing the birthday of James Cottriall (","error":null,"em":0.0,"f1":0.0,"yuan":0.0042788,"forced":false}
+{"arm":"rag","id":"2hop__540035_113442","prediction":"1896","error":null,"em":0.0,"f1":0.5,"yuan":0.0024989,"forced":false}
+{"arm":"agentic_rag","id":"2hop__194532_57594","prediction":"LeMat revolver","error":null,"em":1.0,"f1":1.0,"yuan":0.0526139,"forced":true}
+{"arm":"agentic_rag","id":"2hop__557496_57594","prediction":"LeMat revolver","error":null,"em":1.0,"f1":1.0,"yuan":0.058088,"forced":true}
+{"arm":"agentic_rag","id":"2hop__273020_57594","prediction":"Thompson submachine gun","error":null,"em":0.0,"f1":0.0,"yuan":0.059375,"forced":true}
+{"arm":"agentic_rag","id":"2hop__362912_97805","prediction":"Winter War and Continuation War","error":null,"em":0.0,"f1":0.5714285714285714,"yuan":0.0450328,"forced":true}
+{"arm":"agentic_rag","id":"2hop__286268_97805","prediction":"Winter War","error":null,"em":1.0,"f1":1.0,"yuan":0.0478333,"forced":true}
+{"arm":"agentic_rag","id":"2hop__367336_97805","prediction":"Winter War and Continuation War","error":null,"em":0.0,"f1":0.5714285714285714,"yuan":0.0491275,"forced":true}
+{"arm":"agentic_rag","id":"2hop__83257_19033","prediction":"Backlash","error":null,"em":0.0,"f1":0.0,"yuan":0.0684838,"forced":true}
+{"arm":"agentic_rag","id":"2hop__421324_97805","prediction":"Winter War","error":null,"em":1.0,"f1":1.0,"yuan":0.0485069,"forced":true}
+{"arm":"agentic_rag","id":"2hop__472486_97805","prediction":"Winter War","error":null,"em":1.0,"f1":1.0,"yuan":0.0523881,"forced":true}
+{"arm":"agentic_rag","id":"2hop__91021_19033","prediction":"Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0628263,"forced":true}
+{"arm":"agentic_rag","id":"2hop__80637_19033","prediction":"Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.060538,"forced":true}
+{"arm":"agentic_rag","id":"2hop__424294_19033","prediction":"The Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0661312,"forced":true}
+{"arm":"agentic_rag","id":"2hop__55463_19033","prediction":"The Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0700947,"forced":true}
+{"arm":"agentic_rag","id":"2hop__363214_590899","prediction":"Santa Clara County","error":null,"em":1.0,"f1":1.0,"yuan":0.0069955,"forced":false}
+{"arm":"agentic_rag","id":"2hop__157251_556157","prediction":"Limpopo River","error":null,"em":1.0,"f1":1.0,"yuan":0.0038816,"forced":false}
+{"arm":"agentic_rag","id":"2hop__157339_156796","prediction":"Limpopo River","error":null,"em":1.0,"f1":1.0,"yuan":0.04779,"forced":true}
+{"arm":"agentic_rag","id":"2hop__157285_556157","prediction":"Mzingwane River","error":null,"em":0.0,"f1":0.5,"yuan":0.0472816,"forced":true}
+{"arm":"agentic_rag","id":"2hop__70338_160040","prediction":"Job","error":null,"em":0.0,"f1":0.0,"yuan":0.0641271,"forced":true}
+{"arm":"agentic_rag","id":"2hop__70338_36240","prediction":"Job 19:20","error":null,"em":0.0,"f1":0.0,"yuan":0.0727016,"forced":true}
+{"arm":"agentic_rag","id":"2hop__859431_18803","prediction":"divest from downstream business of all African countries except South Africa and Egypt","error":null,"em":0.0,"f1":0.16,"yuan":0.0518849,"forced":true}
+{"arm":"agentic_rag","id":"2hop__359312_18803","prediction":"selling its entire stake in Royal Dutch Shell","error":null,"em":0.0,"f1":0.2,"yuan":0.0591664,"forced":true}
+{"arm":"agentic_rag","id":"2hop__796221_18803","prediction":"divest from downstream business","error":null,"em":0.0,"f1":0.0,"yuan":0.0520991,"forced":true}
+{"arm":"agentic_rag","id":"2hop__242938_18803","prediction":"divest from downstream business of all African countries except South Africa and Egypt","error":null,"em":0.0,"f1":0.16,"yuan":0.056906,"forced":true}
+{"arm":"agentic_rag","id":"2hop__695432_18803","prediction":"selling its stake","error":null,"em":0.0,"f1":0.13333333333333333,"yuan":0.0585866,"forced":true}
+{"arm":"agentic_rag","id":"2hop__442516_595885","prediction":"Tanzania","error":null,"em":1.0,"f1":1.0,"yuan":0.0477853,"forced":true}
+{"arm":"agentic_rag","id":"2hop__307719_121900","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.0632784,"forced":true}
+{"arm":"agentic_rag","id":"2hop__68158_189357","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.0550898,"forced":true}
+{"arm":"agentic_rag","id":"2hop__77878_189357","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.053009,"forced":true}
+{"arm":"agentic_rag","id":"2hop__142699_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0068177,"forced":false}
+{"arm":"agentic_rag","id":"2hop__215898_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0066317,"forced":false}
+{"arm":"agentic_rag","id":"2hop__567588_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0034683,"forced":false}
+{"arm":"agentic_rag","id":"2hop__518354_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0062831,"forced":false}
+{"arm":"agentic_rag","id":"2hop__536283_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0070089,"forced":false}
+{"arm":"agentic_rag","id":"2hop__6744_6731","prediction":"Northwestern Catalan and Valencian","error":null,"em":1.0,"f1":1.0,"yuan":0.0493817,"forced":true}
+{"arm":"agentic_rag","id":"2hop__6745_6731","prediction":"Northwestern Catalan and Valencian","error":null,"em":1.0,"f1":1.0,"yuan":0.0425452,"forced":true}
+{"arm":"agentic_rag","id":"2hop__83489_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0074511,"forced":false}
+{"arm":"agentic_rag","id":"2hop__83800_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0676928,"forced":true}
+{"arm":"agentic_rag","id":"2hop__16632_110014","prediction":"1517","error":null,"em":1.0,"f1":1.0,"yuan":0.0078799,"forced":false}
+{"arm":"agentic_rag","id":"2hop__44259_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0655476,"forced":true}
+{"arm":"agentic_rag","id":"2hop__35989_623159","prediction":"Yaroslavl Oblast","error":null,"em":1.0,"f1":1.0,"yuan":0.0537251,"forced":true}
+{"arm":"agentic_rag","id":"2hop__144784_623159","prediction":"Yaroslavl Oblast","error":null,"em":1.0,"f1":1.0,"yuan":0.006838,"forced":false}
+{"arm":"agentic_rag","id":"2hop__147260_623159","prediction":"Yaroslavl Oblast","error":null,"em":1.0,"f1":1.0,"yuan":0.0072242,"forced":false}
+{"arm":"agentic_rag","id":"2hop__156702_51769","prediction":"10.75 years (median; average 9.85)","error":null,"em":0.0,"f1":0.4,"yuan":0.0079891,"forced":false}
+{"arm":"agentic_rag","id":"2hop__590631_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0603443,"forced":true}
+{"arm":"agentic_rag","id":"2hop__677160_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0064446,"forced":false}
+{"arm":"agentic_rag","id":"2hop__109242_113442","prediction":"13 August 1896","error":null,"em":1.0,"f1":1.0,"yuan":0.0043981,"forced":false}
+{"arm":"agentic_rag","id":"2hop__388467_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.006363,"forced":false}
+{"arm":"agentic_rag","id":"2hop__253612_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0064347,"forced":false}
+{"arm":"agentic_rag","id":"2hop__814856_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.06488,"forced":true}
+{"arm":"agentic_rag","id":"2hop__540035_113442","prediction":"13 August 1896","error":null,"em":1.0,"f1":1.0,"yuan":0.0041353,"forced":false}
+{"arm":"wiki","id":"2hop__194532_57594","prediction":"LeMat revolver","error":null,"em":1.0,"f1":1.0,"yuan":0.0723472,"forced":true}
+{"arm":"wiki","id":"2hop__557496_57594","prediction":"LeMat revolver","error":null,"em":1.0,"f1":1.0,"yuan":0.0588785,"forced":true}
+{"arm":"wiki","id":"2hop__273020_57594","prediction":"Colt Single Action Army","error":null,"em":0.0,"f1":0.0,"yuan":0.0590249,"forced":true}
+{"arm":"wiki","id":"2hop__362912_97805","prediction":"Winter War","error":null,"em":1.0,"f1":1.0,"yuan":0.0487689,"forced":true}
+{"arm":"wiki","id":"2hop__286268_97805","prediction":"Winter War","error":null,"em":1.0,"f1":1.0,"yuan":0.0543136,"forced":true}
+{"arm":"wiki","id":"2hop__367336_97805","prediction":"Continuation War","error":null,"em":0.0,"f1":0.5,"yuan":0.0477004,"forced":true}
+{"arm":"wiki","id":"2hop__83257_19033","prediction":"The Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0690045,"forced":true}
+{"arm":"wiki","id":"2hop__421324_97805","prediction":"Winter War","error":null,"em":1.0,"f1":1.0,"yuan":0.0437073,"forced":true}
+{"arm":"wiki","id":"2hop__472486_97805","prediction":"Winter War","error":null,"em":1.0,"f1":1.0,"yuan":0.0536715,"forced":true}
+{"arm":"wiki","id":"2hop__91021_19033","prediction":"Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0674846,"forced":true}
+{"arm":"wiki","id":"2hop__80637_19033","prediction":"San Diego","error":null,"em":0.0,"f1":0.0,"yuan":0.0593362,"forced":true}
+{"arm":"wiki","id":"2hop__424294_19033","prediction":"The Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0196106,"forced":false}
+{"arm":"wiki","id":"2hop__55463_19033","prediction":"San Antonio","error":null,"em":0.0,"f1":0.0,"yuan":0.0581911,"forced":true}
+{"arm":"wiki","id":"2hop__363214_590899","prediction":"Santa Clara County","error":null,"em":1.0,"f1":1.0,"yuan":0.0077855,"forced":false}
+{"arm":"wiki","id":"2hop__157251_556157","prediction":"Limpopo River","error":null,"em":1.0,"f1":1.0,"yuan":0.0390058,"forced":true}
+{"arm":"wiki","id":"2hop__157339_156796","prediction":"Limpopo River","error":null,"em":1.0,"f1":1.0,"yuan":0.0074488,"forced":false}
+{"arm":"wiki","id":"2hop__157285_556157","prediction":"Mzingwane River","error":null,"em":0.0,"f1":0.5,"yuan":0.0481322,"forced":true}
+{"arm":"wiki","id":"2hop__70338_160040","prediction":"Job","error":null,"em":0.0,"f1":0.0,"yuan":0.0652175,"forced":true}
+{"arm":"wiki","id":"2hop__70338_36240","prediction":"Job 19:20","error":null,"em":0.0,"f1":0.0,"yuan":0.0604749,"forced":true}
+{"arm":"wiki","id":"2hop__859431_18803","prediction":"trying to find a potential buyer for all of its operations in Finland","error":null,"em":1.0,"f1":1.0,"yuan":0.0521637,"forced":true}
+{"arm":"wiki","id":"2hop__359312_18803","prediction":"trying to find a potential buyer for all of its operations in Finland","error":null,"em":1.0,"f1":1.0,"yuan":0.0559077,"forced":true}
+{"arm":"wiki","id":"2hop__796221_18803","prediction":"finding a potential buyer for all of its operations in Finland","error":null,"em":0.0,"f1":0.8181818181818182,"yuan":0.0612838,"forced":true}
+{"arm":"wiki","id":"2hop__242938_18803","prediction":"trying to find a potential buyer for all of its operations in Finland","error":null,"em":1.0,"f1":1.0,"yuan":0.0526958,"forced":true}
+{"arm":"wiki","id":"2hop__695432_18803","prediction":"divest from downstream business","error":null,"em":0.0,"f1":0.0,"yuan":0.0612256,"forced":true}
+{"arm":"wiki","id":"2hop__442516_595885","prediction":"Tanzania","error":null,"em":1.0,"f1":1.0,"yuan":0.04459,"forced":true}
+{"arm":"wiki","id":"2hop__307719_121900","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.0138365,"forced":false}
+{"arm":"wiki","id":"2hop__68158_189357","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.0527712,"forced":true}
+{"arm":"wiki","id":"2hop__77878_189357","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.045522,"forced":true}
+{"arm":"wiki","id":"2hop__142699_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0102946,"forced":false}
+{"arm":"wiki","id":"2hop__215898_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0100512,"forced":false}
+{"arm":"wiki","id":"2hop__567588_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.009794,"forced":false}
+{"arm":"wiki","id":"2hop__518354_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0094662,"forced":false}
+{"arm":"wiki","id":"2hop__536283_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0100726,"forced":false}
+{"arm":"wiki","id":"2hop__6744_6731","prediction":"Northwestern Catalan and Valencian","error":null,"em":1.0,"f1":1.0,"yuan":0.0702559,"forced":true}
+{"arm":"wiki","id":"2hop__6745_6731","prediction":"Northwestern Catalan and Valencian","error":null,"em":1.0,"f1":1.0,"yuan":0.0839623,"forced":true}
+{"arm":"wiki","id":"2hop__83489_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0522262,"forced":true}
+{"arm":"wiki","id":"2hop__83800_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0578313,"forced":true}
+{"arm":"wiki","id":"2hop__16632_110014","prediction":"1517","error":null,"em":1.0,"f1":1.0,"yuan":0.0136048,"forced":false}
+{"arm":"wiki","id":"2hop__44259_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0599833,"forced":true}
+{"arm":"wiki","id":"2hop__35989_623159","prediction":"Yaroslavl Oblast","error":null,"em":1.0,"f1":1.0,"yuan":0.005354,"forced":false}
+{"arm":"wiki","id":"2hop__144784_623159","prediction":"Yaroslavl Oblast","error":null,"em":1.0,"f1":1.0,"yuan":0.0528316,"forced":true}
+{"arm":"wiki","id":"2hop__147260_623159","prediction":"Yaroslavl Oblast","error":null,"em":1.0,"f1":1.0,"yuan":0.0525114,"forced":true}
+{"arm":"wiki","id":"2hop__156702_51769","prediction":"10.75 years","error":null,"em":0.0,"f1":0.2857142857142857,"yuan":0.0180762,"forced":false}
+{"arm":"wiki","id":"2hop__590631_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0054716,"forced":false}
+{"arm":"wiki","id":"2hop__677160_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0051907,"forced":false}
+{"arm":"wiki","id":"2hop__109242_113442","prediction":"13 August 1896","error":null,"em":1.0,"f1":1.0,"yuan":0.0081731,"forced":false}
+{"arm":"wiki","id":"2hop__388467_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0067469,"forced":false}
+{"arm":"wiki","id":"2hop__253612_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0063821,"forced":false}
+{"arm":"wiki","id":"2hop__814856_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0563825,"forced":true}
+{"arm":"wiki","id":"2hop__540035_113442","prediction":"13 August 1896","error":null,"em":1.0,"f1":1.0,"yuan":0.0054405,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__194532_57594","prediction":"LeMat revolver","error":null,"em":1.0,"f1":1.0,"yuan":0.060993,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__557496_57594","prediction":"LeMat revolver","error":null,"em":1.0,"f1":1.0,"yuan":0.0626788,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__273020_57594","prediction":"Let's go with the most","error":null,"em":0.0,"f1":0.0,"yuan":0.064753,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__362912_97805","prediction":"Winter War","error":null,"em":1.0,"f1":1.0,"yuan":0.0486481,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__286268_97805","prediction":"Winter War","error":null,"em":1.0,"f1":1.0,"yuan":0.0538086,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__367336_97805","prediction":"Winter War","error":null,"em":1.0,"f1":1.0,"yuan":0.0486823,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__83257_19033","prediction":"The Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0611986,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__421324_97805","prediction":"Continuation War","error":null,"em":0.0,"f1":0.5,"yuan":0.0448963,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__472486_97805","prediction":"Winter War","error":null,"em":1.0,"f1":1.0,"yuan":0.0530273,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__91021_19033","prediction":"The Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.049268,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__80637_19033","prediction":"The Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0561832,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__424294_19033","prediction":"The Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0069459,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__55463_19033","prediction":"The Great American Bash","error":null,"em":1.0,"f1":1.0,"yuan":0.0573022,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__363214_590899","prediction":"Santa Clara County","error":null,"em":1.0,"f1":1.0,"yuan":0.0094183,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__157251_556157","prediction":"Limpopo River","error":null,"em":1.0,"f1":1.0,"yuan":0.0399343,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__157339_156796","prediction":"Limpopo River","error":null,"em":1.0,"f1":1.0,"yuan":0.0088972,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__157285_556157","prediction":"Mzingwane River","error":null,"em":0.0,"f1":0.5,"yuan":0.0497888,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__70338_160040","prediction":"Job","error":null,"em":0.0,"f1":0.0,"yuan":0.0586196,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__70338_36240","prediction":"Job 19:20","error":null,"em":0.0,"f1":0.0,"yuan":0.0657147,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__859431_18803","prediction":"trying to find a potential buyer for all of its operations in Finland","error":null,"em":1.0,"f1":1.0,"yuan":0.048401,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__359312_18803","prediction":"trying to find a potential buyer for all of its operations in Finland","error":null,"em":1.0,"f1":1.0,"yuan":0.0489215,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__796221_18803","prediction":"selling its operations in Finland","error":null,"em":0.0,"f1":0.47058823529411764,"yuan":0.0598945,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__242938_18803","prediction":"trying to find a potential buyer for all of its operations in Finland","error":null,"em":1.0,"f1":1.0,"yuan":0.0524491,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__695432_18803","prediction":"selling its downstream business","error":null,"em":0.0,"f1":0.125,"yuan":0.0606377,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__442516_595885","prediction":"Tanzania","error":null,"em":1.0,"f1":1.0,"yuan":0.0428355,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__307719_121900","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.0549958,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__68158_189357","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.0562223,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__77878_189357","prediction":"Stanford University","error":null,"em":1.0,"f1":1.0,"yuan":0.0225011,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__142699_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0100774,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__215898_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0100175,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__567588_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.011245,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__518354_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0094662,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__536283_67465","prediction":"March 11, 2011","error":null,"em":1.0,"f1":1.0,"yuan":0.0102754,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__6744_6731","prediction":"Northwestern Catalan and Valencian","error":null,"em":1.0,"f1":1.0,"yuan":0.0775711,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__6745_6731","prediction":"Northwestern Catalan and Valencian","error":null,"em":1.0,"f1":1.0,"yuan":0.0484535,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__83489_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0492517,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__83800_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0512277,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__16632_110014","prediction":"1517","error":null,"em":1.0,"f1":1.0,"yuan":0.0166549,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__44259_747874","prediction":"Jamie Murray","error":null,"em":1.0,"f1":1.0,"yuan":0.0572942,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__35989_623159","prediction":"Yaroslavl Oblast","error":null,"em":1.0,"f1":1.0,"yuan":0.006852,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__144784_623159","prediction":"Yaroslavl Oblast","error":null,"em":1.0,"f1":1.0,"yuan":0.0530901,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__147260_623159","prediction":"Yaroslavl Oblast","error":null,"em":1.0,"f1":1.0,"yuan":0.0500214,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__156702_51769","prediction":"10.75 years","error":null,"em":0.0,"f1":0.2857142857142857,"yuan":0.0567693,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__590631_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0056358,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__677160_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0053677,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__109242_113442","prediction":"13 August 1896","error":null,"em":1.0,"f1":1.0,"yuan":0.0078989,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__388467_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0068987,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__253612_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0116217,"forced":false}
+{"arm":"wiki_before_last_change","id":"2hop__814856_110882","prediction":"1 January 1986","error":null,"em":1.0,"f1":1.0,"yuan":0.0708787,"forced":true}
+{"arm":"wiki_before_last_change","id":"2hop__540035_113442","prediction":"13 August 1896","error":null,"em":1.0,"f1":1.0,"yuan":0.0054445,"forced":false}

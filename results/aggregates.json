@@ -1,0 +1,61 @@
+{
+ "note": "这些数由没有公开的运行日志汇总而来，外部无法从本仓库重新计算。",
+ "musique_runs": {
+  "closed": {
+   "started_utc": "2026-12-18T13:59:54Z",
+   "finished_utc": "2026-12-18T14:02:58Z",
+   "options": {},
+   "questions": 500,
+   "ledger_calls": 500,
+   "record_calls": 500,
+   "average_parallel_questions": 8.1
+  },
+  "rag": {
+   "started_utc": "2026-12-18T13:59:54Z",
+   "finished_utc": "2026-12-18T14:11:42Z",
+   "options": {
+    "k": 8,
+    "snippet_chars": 2000
+   },
+   "questions": 500,
+   "ledger_calls": 1500,
+   "record_calls": 1500,
+   "average_parallel_questions": 6.0
+  },
+  "agentic_rag": {
+   "started_utc": "2026-12-18T14:11:43Z",
+   "finished_utc": "2026-12-18T15:06:30Z",
+   "options": {
+    "k": 5,
+    "snippet_chars": 240
+   },
+   "questions": 500,
+   "ledger_calls": 12922,
+   "record_calls": 12922,
+   "average_parallel_questions": 7.9
+  },
+  "wiki": {
+   "started_utc": "2026-12-18T14:32:35Z",
+   "finished_utc": "2026-12-18T15:08:48Z",
+   "options": {},
+   "questions": 500,
+   "ledger_calls": 11058,
+   "record_calls": 11058,
+   "average_parallel_questions": 11.8
+  }
+ },
+ "wiki_build": {
+  "passages": 7029,
+  "pages": 7342,
+  "facts": 39389,
+  "links": 21856,
+  "batches": 168,
+  "skipped_passages": 3,
+  "input_tokens": 1937343,
+  "output_tokens": 1536352,
+  "yuan": 5.6980248,
+  "minutes_second_start": 15.246,
+  "page_vectors_yuan": 0.8029,
+  "passage_vectors_yuan": 0.4066
+ }
+}
